@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "ms-toolsai.datawrangler",
+        "repreng.csv",
+        "streetsidesoftware.code-spell-checker",
+        "thebarkman.vscode-djaneiro",
+        "ms-toolsai.jupyter",
+        "pkief.material-icon-theme",
+        "davidanson.vscode-markdownlint",
+        "esbenp.prettier-vscode",
+        "ms-python.python"
+    ]
+}
