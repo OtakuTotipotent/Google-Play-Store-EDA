@@ -1,7 +1,6 @@
 {
     "recommendations": [
         "ms-toolsai.datawrangler",
-        "repreng.csv",
         "streetsidesoftware.code-spell-checker",
         "thebarkman.vscode-djaneiro",
         "ms-toolsai.jupyter",
